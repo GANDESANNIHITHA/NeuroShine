@@ -10,6 +10,7 @@
 //   DATA_DIR     where accounts are stored. Keep it out of the website folder and out of synced folders.
 //   PUBLIC_HTTPS set to 1 when the site is served over HTTPS. Required before going public.
 //   TRUST_PROXY  set to 1 only behind a proxy that sets X-Forwarded-For.
+//   IP_HEADER    with TRUST_PROXY: the header that holds the visitor's address, if not X-Forwarded-For. On Render: cf-connecting-ip.
 //   SITE_URL     the site's public address, like https://example.org. Adds links to email alerts.
 //   MAIL_...     email alerts. See email.js: "node server/email.js" sets them up on your own computer.
 "use strict";
@@ -26,7 +27,7 @@ const ROOT = path.join(__dirname, "..");
 const PORT = Number(process.env.PORT) || 5178;
 const HOST = process.env.HOST || "127.0.0.1";
 const HTTPS = process.env.PUBLIC_HTTPS === "1";
-const PROXY = process.env.TRUST_PROXY === "1";
+const PROXY = process.env.TRUST_PROXY === "1", IP_HEADER = (process.env.IP_HEADER || "x-forwarded-for").toLowerCase();
 // In the user's own folder, not AppData: apps installed from the Microsoft Store get a private copy of AppData, so accounts would differ between them.
 const DATA_DIR = process.env.DATA_DIR || path.join(os.homedir(), ".spectrumspark");
 
@@ -134,7 +135,7 @@ function send(res, status, body, extra) {
   res.end(JSON.stringify(body));
 }
 function ip(req) {
-  const f = PROXY && String(req.headers["x-forwarded-for"] || "").split(",").pop().trim();
+  const f = PROXY && String(req.headers[IP_HEADER] || req.headers["x-forwarded-for"] || "").split(",").pop().trim();
   return f || req.socket.remoteAddress;
 }
 function token(req) {

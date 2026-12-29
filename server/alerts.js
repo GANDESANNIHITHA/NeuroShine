@@ -7,7 +7,8 @@ const email = require("./email.js");
 
 const CODE_LIFE = 15 * 60e3, CODE_TRIES = 5, TRIES = 3, WAIT = 5 * 60e3;
 // SITE_URL, like https://example.org, adds a link to the emails. Without it they only name the page.
-const SITE = /^https?:\/\/[^\s/]+\/?$/.test(process.env.SITE_URL || "") ? process.env.SITE_URL.replace(/\/$/, "") : "";
+// Render gives its own address in RENDER_EXTERNAL_URL.
+const ADDRESS = process.env.SITE_URL || process.env.RENDER_EXTERNAL_URL || "", SITE = /^https?:\/\/[^\s/]+\/?$/.test(ADDRESS) ? ADDRESS.replace(/\/$/, "") : "";
 
 const PATIENT = ["My bookings", "bookings.html"], STAFF = ["For hospitals", "myhospital.html"], OWNER = ["Check hospitals", "owner.html"], PARENT = ["Achievements", "achievements.html"];
 const ALERTS = {

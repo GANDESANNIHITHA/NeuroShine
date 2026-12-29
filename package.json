@@ -2,7 +2,7 @@
   "name": "neuroshine",
   "private": true,
   "engines": {
-    "node": ">=22.13"
+    "node": ">=22.13 <27"
   },
   "scripts": {
     "start": "node server/server.js",

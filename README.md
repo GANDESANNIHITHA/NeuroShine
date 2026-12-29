@@ -9,8 +9,10 @@ with a small Node server.
 - **Run it from VS Code:** open this folder, then choose Run > Run Without Debugging (Ctrl+F5). It starts the server and opens Chrome.
   Opening an `.html` file directly shows the pages, but accounts and the chat need the server.
 - **Test it:** `npm test`
-- **Publish it:** accounts need a Node host with HTTPS and a disk that survives restarts (on Render: a Web Service
-  with a persistent disk, not a Static Site). Set `HOST=0.0.0.0`, `PUBLIC_HTTPS=1`, `TRUST_PROXY=1` and `DATA_DIR` to the disk.
+- **Publish it on Render:** New > Blueprint, then choose this repository. Render reads `render.yaml` and updates the site after every push to `main`.
+  The free plan erases accounts and bookings on every restart and can't send email. `render.yaml` says which lines to change for a paid plan with a disk.
+- **Publish it elsewhere:** accounts need a Node host with HTTPS and a disk that survives restarts.
+  Set `HOST=0.0.0.0`, `PUBLIC_HTTPS=1`, `TRUST_PROXY=1` and `DATA_DIR` to the disk.
 
 ## Specialists and hospitals near a town
 

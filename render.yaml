@@ -1,0 +1,29 @@
+# Settings for Render (https://render.com). Render reads this file from GitHub and sets up the site by itself.
+services:
+  - type: web
+    name: neuroshine
+    runtime: node
+    # Free: no cost, but accounts, bookings and saved chats are erased whenever the site restarts, sleeps or is updated.
+    # Before real families use the site, change "free" to "0.5c-512mb" (paid) and remove the # from the lines marked KEEP.
+    plan: free
+    region: virginia
+    branch: main
+    buildCommand: npm ci --omit=dev
+    startCommand: node server/server.js
+    healthCheckPath: /index.html
+    # disk:                       # KEEP
+    #   name: neuroshine-data     # KEEP
+    #   mountPath: /var/data      # KEEP
+    #   sizeGB: 1                 # KEEP
+    envVars:
+      # - key: DATA_DIR           # KEEP
+      #   value: /var/data        # KEEP
+      - key: HOST
+        value: 0.0.0.0
+      - key: PUBLIC_HTTPS
+        value: "1"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: IP_HEADER
+        value: cf-connecting-ip
+# Never write passwords or keys in this file: it's public. Add them in Render under Environment.
