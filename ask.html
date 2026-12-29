@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask a question | NeuroShine</title>
+<meta name="description" content="Ask about autism signs, treatments, food, daily life and finding care, and learn basic first aid.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. The first aid steps below work without JavaScript. The chat needs it.</p></noscript>
+<main id="main" class="wrap banded lively in-ask">
+<div class="band blue deep">
+<h1>Ask a question</h1>
+<p class="lead">Get quick answers about autism, treatments, food, daily life and finding care. This is a computer program, not a doctor, and it can be wrong.</p>
+</div>
+<div class="chatwith">
+<section class="panel askbox" aria-labelledby="chatTitle">
+<div class="chathead"><h2 id="chatTitle">Chat</h2><button class="linkbtn" type="button" id="chatClear" hidden>New chat</button></div>
+<div class="chatlog" id="chatLog" tabindex="0" role="region" aria-label="Conversation"></div>
+<p class="sr" id="chatSay" role="status"></p>
+<form id="chatForm"><label class="sr" for="chatText">Your question</label><textarea id="chatText" rows="2" maxlength="1000" placeholder="Type your question" aria-describedby="chatNote"></textarea><button class="btn" type="submit" id="chatSend">Send</button></form>
+<div class="keep" id="chatSave" hidden><label class="tick"><input type="checkbox" id="chatKeep" checked><span>Save to my chat history</span></label><a href="history.html">See chat history</a></div>
+<p class="small" id="chatGuest" hidden><a href="login.html">Sign in</a> to save your chats.</p>
+<p class="error" id="chatKept" role="status"></p>
+<p class="small" id="chatNote">Questions may be sent to Anthropic, the company behind our AI, so leave out names and private details. In danger? Call 911, or call or text 988.</p>
+</section>
+<span data-pic="topics"></span>
+</div>
+
+<section id="firstaid">
+<div class="peek"><div><h2>Basic first aid</h2>
+<p>These steps don't replace a first aid class. The Red Cross and many hospitals teach one.</p></div><span data-pic="firstaid"></span></div>
+<details open><summary><span data-icon="seizure"></span>Seizure</summary><div class="inside"><ul>
+<li>Stay with the person and time the seizure.</li>
+<li>Move hard or sharp things away. Don't hold the person down.</li>
+<li>Turn them gently onto their side.</li>
+<li>Put nothing in their mouth. Give no food, water or pills until they're fully awake.</li>
+</ul><p class="note"><strong>Call 911 if</strong> it lasts more than 5 minutes, it's their first seizure, another one follows, they're hurt, it happened in water, or they have trouble breathing or waking up.</p></div></details>
+<details><summary><span data-icon="choke"></span>Choking</summary><div class="inside"><ul>
+<li>If they can cough or speak, let them keep coughing.</li>
+<li><strong>From age 1:</strong> if they can't breathe, cough or speak, give 5 firm blows between the shoulder blades, then 5 quick thrusts above the belly button. Keep alternating.</li>
+<li><strong>Under age 1:</strong> give 5 back blows, then 5 chest thrusts. Never press on a baby's belly.</li>
+<li>If they pass out, start CPR. Only take out an object you can see.</li>
+</ul><p class="note"><strong>Call 911 right away</strong> if someone can't breathe. Have another person call while you help.</p></div></details>
+<details><summary><span data-icon="allergy"></span>Serious allergic reaction</summary><div class="inside"><ul>
+<li>Signs are trouble breathing, a swollen face or tongue, or hives with vomiting or fainting.</li>
+<li>Use the person's own prescribed epinephrine auto-injector right away, as their doctor showed you.</li>
+<li>Don't use an allergy pill instead. It works too slowly and doesn't help breathing.</li>
+</ul><p class="note"><strong>Call 911 every time,</strong> even if they feel better after the injection.</p></div></details>
+<details><summary><span data-icon="poison"></span>Swallowed poison, battery or too much medicine</summary><div class="inside"><ul>
+<li>Call Poison Control at 800-222-1222 before doing anything else, even if the person seems fine.</li>
+<li>Don't make them vomit.</li>
+<li>Keep the package to show what it was.</li>
+<li>A swallowed button battery needs an emergency room right away. It can cause serious burns within 2 hours.</li>
+</ul><p class="note"><strong>Call 911 if</strong> they collapse, have a seizure, have trouble breathing or can't be woken.</p></div></details>
+<details><summary><span data-icon="tap"></span>Burn</summary><div class="inside"><ul>
+<li>Hold it under cool, not cold, running water for 10 to 20 minutes.</li>
+<li>Take off rings and tight clothing near the burn, but nothing that's stuck to the skin.</li>
+<li>Cover it loosely with a clean, dry cloth.</li>
+<li>Don't use ice, butter, oil or toothpaste.</li>
+</ul><p class="note"><strong>Get medical care for</strong> a burn that is large, deep or white, or on the face, hands, feet, joints or genitals.</p></div></details>
+<details><summary><span data-icon="nose"></span>Nosebleed</summary><div class="inside"><ul>
+<li>Sit up and lean forward, not back.</li>
+<li>Pinch the soft part of the nose for 10 to 15 minutes without letting go to check.</li>
+</ul><p class="note"><strong>Call 911 if</strong> it doesn't stop after 15 minutes of pinching, there's a lot of blood, it follows a head injury, or the person feels faint.</p></div></details>
+<details><summary><span data-icon="pills"></span>First aid medicines: safety basics</summary><div class="inside"><ul>
+<li>Ask a pharmacist which medicines suit the person before you need them. Mention every medicine they take.</li>
+<li>Don't give aspirin to a child or teen unless their doctor says so. It's linked to Reye's syndrome, which is rare but serious.</li>
+<li>Read the active ingredients. Cold medicines often contain the same painkiller as other products, so it's easy to give it twice.</li>
+<li>Use the measuring cup or syringe that comes with the medicine, not a kitchen spoon.</li>
+<li>Keep all medicines locked away and in their own packages.</li>
+</ul></div></details>
+<details><summary><span data-icon="quiet"></span>Helping an autistic person in an emergency</summary><div class="inside"><ul>
+<li>Tell the 911 operator and the ambulance crew that the person is autistic, and how they communicate.</li>
+<li>Use few, plain words. Say what will happen before you touch them, and give time to answer.</li>
+<li>Lower noise and light if you can. Offer headphones or a favorite object.</li>
+<li>Look for injuries yourself. Some autistic people don't show pain in the usual way.</li>
+<li>Keep a card ready with their medicines, allergies, doctor and what calms them.</li>
+</ul></div></details>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

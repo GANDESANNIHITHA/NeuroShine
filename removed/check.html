@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check for signs of autism | NeuroShine</title>
+<meta name="description" content="A private, two-minute signs checklist for children, teens and adults, with notes to take to a doctor.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. Please turn on JavaScript for the age guide, signs checker and care finder.</p></noscript>
+<main id="main" class="wrap">
+<div class="noprint">
+<h1>Check for signs</h1>
+<p class="lead">Answer a few questions and get next steps, plus notes to take to a doctor. It takes about two minutes.</p>
+<p class="note"><strong>This can't diagnose autism.</strong> It's a conversation starter, not a tested medical tool, and it can be wrong in both directions. Your answers stay on this page and disappear when you close it.</p>
+<form id="checkForm" class="panel gap" novalidate>
+<div class="field"><label for="ageSel">How old is the person?</label><select id="ageSel"></select></div>
+<p class="small">Born more than 3 weeks early and under 2? Count age from the due date.</p>
+<div id="questions" aria-live="polite"></div>
+<div id="submitRow" hidden><p class="error" id="err" role="alert"></p><button class="btn" type="submit">See next steps</button></div>
+</form>
+</div>
+<section id="out"></section>
+<section class="noprint">
+<details><summary>How the result is worked out</summary><div class="inside">
+<p>For children under 6, we ask about skills most children have by that age, from CDC milestone lists, and about repeated behaviors and sensory reactions. Two missing skills, or one missing skill plus one frequent behavior, leads to “ask for an evaluation”. Any lost skill always does.</p>
+<p>From age 6, we look for frequent signs in both areas that doctors use: social communication, and repeated behavior or sensory differences. Three or more in the first and two or more in the second leads to “ask for an evaluation”.</p>
+<p>We wrote these rules to be cautious. They haven't been tested in a study, so we don't show a score or a percentage.</p>
+</div></details>
+<details><summary>Tests that professionals use</summary><div class="inside">
+<ul><li><strong>M-CHAT-R/F</strong>: a parent questionnaire for ages 16 to 30 months. <a href="https://www.mchatscreen.com/" target="_blank" rel="noopener">Official site</a></li>
+<li><strong>ADOS-2</strong>: a structured session where a trained examiner watches how someone plays, talks and interacts.</li>
+<li><strong>ADI-R</strong>: a detailed interview with a parent or carer about early development.</li></ul>
+<p>An evaluation may also include hearing, language, learning and genetic tests. No blood test or brain scan can diagnose autism.</p>
+</div></details>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/data-states.js"></script>
+<script src="js/app.js"></script>
+<script src="js/checker.js"></script>
+</body>
+</html>

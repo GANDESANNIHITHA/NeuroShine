@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose a new password | NeuroShine</title>
+<meta name="description" content="Choose a new password for your NeuroShine account.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a>. Please turn on JavaScript to use accounts.</p></noscript>
+<main id="main" class="wrap banded">
+<div class="band teal split">
+<div><h1>Choose a new password</h1><p><a href="login.html">Back to sign in</a></p></div>
+<div>
+<form id="codeForm" class="panel form" method="post" novalidate>
+<p>We'll email you a 6-digit code to check that it's you.</p>
+<div class="field"><label for="email">Email you signed up with</label><input id="email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+<p class="error" role="alert"></p>
+<button class="btn" type="submit">Send me a code</button>
+<p><button class="linkbtn" type="button" id="haveCode">I have a code</button></p>
+</form>
+<form id="resetForm" class="panel form" method="post" novalidate hidden>
+<p class="note" id="codeSent" role="status" tabindex="-1" hidden>If there's an account with that email, a code is on its way. It can take a minute. Check your spam folder too.</p>
+<div class="field"><label for="email2">Email you signed up with</label><input id="email2" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+<div class="field"><label for="code">6-digit code</label><input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" required></div>
+<div class="field"><label for="password">New password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="passwordHint"><button type="button" data-show="password" aria-label="Show password">Show</button></div><p class="small" id="passwordHint">At least 12 characters. Three or four random words work well.</p></div>
+<p class="error" role="alert"></p>
+<button class="btn" type="submit">Save and sign in</button>
+<p><button class="linkbtn" type="button" id="newCode">Send me a new code</button></p>
+</form>
+</div>
+</div>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

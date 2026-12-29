@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find autism care by country and state | NeuroShine</title>
+<meta name="description" content="Early intervention contacts for every US state and territory, plus hospital and university autism programs, and where to start in other countries.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. Please turn on JavaScript for the age guide and care finder.</p></noscript>
+<main id="main" class="wrap banded lively in-care">
+<div class="band teal deep">
+<h1>Find care near you</h1>
+<p class="lead">Choose your country and state. In the United States, add your city or ZIP code to see hospitals and specialists nearby, such as pediatric neurologists. For other countries, we show where to start, some hospitals we found, and ways to search nearby.</p>
+<p id="acct"></p>
+<p><a href="hospitals.html">Registered hospitals you can book directly</a></p>
+</div>
+<form class="panel filters" id="careForm">
+<div class="field"><label for="country">Country or territory</label><select id="country"></select></div>
+<div class="field" id="stateField"><label for="state" id="stateLabel">State or territory</label><select id="state"></select></div>
+<div class="field"><label for="age">Who needs care?</label><select id="age"><option value="">Any age</option><option value="child">A child (0 to 12)</option><option value="teen">A teen (13 to 17)</option><option value="adult">An adult (18+)</option></select></div>
+<div class="field"><label for="need">What do you need?</label><select id="need"><option value="">Anything</option></select></div>
+<div class="field"><label for="town">City or ZIP code</label><input id="town" type="text" maxlength="60" autocomplete="postal-code"></div>
+<button class="btn" type="submit">Search</button>
+<span class="mapart" data-pic="map"></span>
+</form>
+<section id="careResults" aria-live="polite"></section>
+<section class="panel withpic">
+<div>
+<h2>When you call</h2>
+<p>Say: “I'd like an autism evaluation for my child” (or “for myself”). Then ask:</p>
+<ul><li>Do you evaluate this age? Do you need a referral?</li><li>How long is the wait, and is there a cancellation list?</li><li>Do you take my insurance (or Medicaid, in the US)? What will I pay?</li><li>Will I get a written report that my school or insurer accepts?</li><li>What treatment do you offer after a diagnosis?</li><li>Can you provide an interpreter or a quiet waiting space?</li></ul>
+</div>
+<span data-pic="phonecall"></span>
+</section>
+<p class="small">The hospital lists are a starting point, not a ranking or an endorsement, and programs don't pay to be here. Contact details for the large programs were gathered from hospital and government websites in December 2026. The nearby lists come straight from the government: the <a href="https://npiregistry.cms.hhs.gov/search" target="_blank" rel="noopener">national provider directory<span class="small"> (new tab)</span></a> and <a href="https://data.cms.gov/provider-data/dataset/xubh-q36u" target="_blank" rel="noopener">Medicare's hospital list<span class="small"> (new tab)</span></a>. Please confirm ages, services and insurance when you call.</p>
+</main>
+<footer id="foot"></footer>
+<script src="js/data-world.js"></script>
+<script src="js/data-orgs.js"></script>
+<script src="js/data-states.js"></script>
+<script src="js/data-centers.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

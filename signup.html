@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create an account | NeuroShine</title>
+<meta name="description" content="Create a NeuroShine account.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a>. Please turn on JavaScript to use accounts.</p></noscript>
+<main id="main" class="wrap banded">
+<div class="band teal split">
+<div>
+<h1>Create an account</h1>
+<p class="note" id="deleted" role="status" hidden>Your account and its details have been deleted.</p>
+<p class="lead">Save hospitals, send booking requests and keep your chats. Everything else works without an account.</p>
+</div>
+<form id="signupForm" class="panel form" method="post" novalidate>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+<div class="field"><label for="name">First name or nickname <span class="opt">(optional)</span></label><input id="name" name="name" type="text" autocomplete="given-name" maxlength="60"></div>
+<div class="field"><label for="password">Password</label><div class="pw"><input id="password" name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="passwordHint"><button type="button" data-show="password" aria-label="Show password">Show</button></div><p class="small" id="passwordHint">At least 12 characters. Three or four random words work well.</p></div>
+<label class="tick"><input type="checkbox" name="age13" required><span>I am 13 or older</span></label>
+<p class="error" role="alert"></p>
+<button class="btn" type="submit">Create account</button>
+<p>Already have an account? <a href="login.html">Sign in</a> or <a href="forgot.html">choose a new password</a></p>
+<p>Work for a hospital? <a href="myhospital.html">Register your hospital</a></p>
+</form>
+</div>
+<p class="small">We store your email, the name you give, the hospitals you save, your bookings, the chats you save, anything you post on Parent support, and a scrambled form of your password that can't be read back. <a href="about.html">Your privacy</a></p>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/account.js"></script>
+</body>
+</html>

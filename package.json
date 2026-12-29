@@ -1,0 +1,14 @@
+{
+  "name": "neuroshine",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test server/server.test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.22.0"
+  }
+}

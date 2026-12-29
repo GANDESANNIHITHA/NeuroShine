@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a hospital visit | NeuroShine</title>
+<meta name="description" content="Ask a hospital for a checkup, a room or an urgent visit, or get its phone number to book directly.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. This page needs JavaScript.</p></noscript>
+<main id="main" class="wrap banded">
+<div class="band blue">
+<h1>Book a hospital visit</h1>
+<p class="lead">Ask for a checkup, a hospital room or an urgent visit. Fill in the form yourself, or tell the booking helper what you need.</p>
+</div>
+<p class="note urgent"><strong>Emergency? Don't book, call.</strong> In the US, call <a href="tel:911">911</a>. Elsewhere, call your local emergency number. <a href="emergency.html">Emergency help</a></p>
+<div class="bookgrid" id="bookGrid">
+<section class="panel askbox" id="helper" aria-labelledby="helperTitle">
+<h2 id="helperTitle">Booking helper</h2>
+<div class="chatlog" id="helpLog" role="log" aria-live="polite" tabindex="0" aria-label="Booking helper messages"></div>
+<form id="helpForm" class="chatform" novalidate><label class="sr" for="helpText">Your message</label><textarea id="helpText" rows="2" maxlength="600" placeholder="Type here"></textarea><button class="btn" type="submit" id="helpSend">Send</button></form>
+<p class="small">It only fills in the form. You check it and send it. What you type here, including a patient's name, may go to Anthropic, our AI company. Phone numbers are taken out first.</p>
+</section>
+<form id="bookForm" class="panel form bookform" method="post" novalidate>
+<h2 id="formHead" tabindex="-1">Your request</h2>
+<div class="field"><label for="hospital">Hospital</label><select id="hospital" name="hospital"></select></div>
+<div id="about" class="note" aria-live="polite" hidden></div>
+<fieldset class="q"><legend>What do you need?</legend><div class="opts">
+<label><input type="radio" name="kind" value="checkup"><span>Checkup appointment</span></label>
+<label><input type="radio" name="kind" value="room"><span>Hospital room</span></label>
+<label><input type="radio" name="kind" value="urgent"><span>Urgent visit</span></label></div></fieldset>
+<p class="note urgent" id="urgentNote" hidden><strong>Someone has to read this request first,</strong> so you may wait hours for a reply. If it can't wait, call the hospital. If life is at risk, call an ambulance.</p>
+<div class="field"><label for="patient">Patient's name</label><input id="patient" name="patient" type="text" maxlength="80" required></div>
+<div class="field"><label for="age">Patient's age</label><select id="age" name="age"><option value="">Choose an age group</option><option value="child">Child (0 to 12)</option><option value="teen">Teen (13 to 17)</option><option value="adult">Adult (18+)</option></select><p class="small" id="ageNote" role="status"></p></div>
+<fieldset class="q" id="slotField" hidden><legend>Open times</legend><div class="form">
+<p>Choose one and it's booked straight away. Times are on the hospital's clock.</p>
+<div class="field"><label for="slotDay">Day</label><select id="slotDay" name="slotDay"></select></div>
+<div class="opts" id="slotTimes" role="radiogroup" aria-label="Time"></div>
+<label class="tick"><input type="checkbox" name="other"><span>None of these suit me. Ask for another date.</span></label></div></fieldset>
+<div class="form" id="askDay">
+<div class="field"><label for="day">Date you'd like</label><input id="day" name="day" type="date" required></div>
+<div class="field"><label for="part">Time of day</label><select id="part" name="part"><option value="any">Any time</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option></select></div>
+</div>
+<div class="field" id="nightsField" hidden><label for="nights">Number of nights</label><input id="nights" name="nights" type="number" min="1" max="30" value="1" inputmode="numeric"></div>
+<div class="field"><label for="phone">Phone number, with country code</label><input id="phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="+1 555 010 0199" required></div>
+<label class="tick" id="whatsappField" hidden><input type="checkbox" name="whatsapp"><span>After I've seen the doctor, the hospital may send my prescription to this number on WhatsApp.</span></label>
+<div class="field"><label for="note">Anything the hospital should know <span class="opt">(optional)</span></label><textarea id="note" name="note" rows="3" maxlength="500" aria-describedby="noteHint"></textarea><p class="small" id="noteHint">For example, a quiet waiting space or an interpreter. Leave out private details they don't need yet.</p></div>
+<p class="error" role="alert"></p>
+<p id="needSignIn" hidden><a class="btn" id="signInBook" href="login.html#next=book">Sign in to send a request</a></p>
+<div class="acts"><button class="btn" type="submit" id="sendBooking">Send request</button><button class="btn alt" type="button" id="directBtn" aria-expanded="false" aria-controls="direct">Book an appointment directly</button></div>
+<section class="direct" id="direct" aria-labelledby="directTitle" hidden></section>
+<p class="small">Under 18? Ask a parent or guardian to book with you. <span id="whoSees"></span></p>
+</form>
+</div>
+<section id="ready" class="panel form" hidden>
+<h2 id="readyTitle" tabindex="-1">Your request is written, but not sent yet</h2>
+<p class="note urgent" id="readyUrgent" hidden></p>
+<p id="readyHow"></p>
+<div class="field"><label for="readyText">Your request</label><textarea id="readyText" rows="14"></textarea></div>
+<div class="acts" id="readyActs"><button type="button" class="btn" id="readyCopy">Copy the request</button><span id="readyLinks"></span><button type="button" class="linkbtn" id="readyBack">Change my answers</button></div>
+<p role="status" id="readyMsg"></p>
+<p class="small">We haven't saved this request. Nothing is booked until the hospital gives you a date and time.</p>
+</section>
+<section id="booked" class="panel" hidden>
+<h2 id="bookedTitle" tabindex="-1">Request sent</h2>
+<p class="note urgent" id="bookedUrgent" hidden></p>
+<p id="bookedTime" hidden></p>
+<p id="bookedWhere" hidden></p>
+<p id="bookedWait">This isn't a confirmed booking yet. Check <a href="bookings.html">My bookings</a> for the hospital's reply. <span id="bookedAlerts"></span> If your date is close or you hear nothing, call them.</p>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/data-centers.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/services.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My bookings | NeuroShine</title>
+<meta name="description" content="See or cancel your hospital booking requests.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. This page needs JavaScript.</p></noscript>
+<main id="main" class="wrap banded">
+<div class="band blue">
+<h1>My bookings</h1>
+<p class="lead">Requests you've sent, and what the hospital said.</p>
+</div>
+<p id="bookMsg" class="note" role="status" tabindex="-1" hidden></p>
+<div id="myBookings" class="stack"></div>
+<p id="noBookings" hidden>You have no bookings yet.</p>
+<div class="row"><a class="btn" href="book.html">Book a visit</a></div>
+<section id="alerts" class="panel alerts" aria-labelledby="alertsTitle" hidden></section>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/services.js"></script>
+</body>
+</html>

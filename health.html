@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health diary: seizures, medicines and a report for the doctor | NeuroShine</title>
+<meta name="description" content="Write down seizures, medicines and behavior by voice or typing, and make a clear report for the doctor.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. Please turn on JavaScript to use the diary.</p></noscript>
+<main id="main" class="wrap banded lively in-health">
+<div class="band plum">
+<h1>Health diary</h1>
+<p class="lead">Write down seizures, medicines and behavior when they happen. Then show the doctor one clear report, instead of trying to remember.</p>
+<p>Your diary stays in this browser on this device. We never receive it. Anyone who uses this browser can open it, so <a href="#copy">keep a copy</a> and use your own device.</p>
+</div>
+<p class="note urgent" id="blocked" role="status" hidden><strong>This browser isn't letting us keep your diary.</strong> It will be lost when you close the page. Print the report first, or leave private browsing.</p>
+
+<section class="panel timer withpic" aria-labelledby="timerTitle">
+<div>
+<h2 id="timerTitle">Is a seizure happening now?</h2>
+<p>Stay with them, turn them gently onto their side, and put nothing in their mouth. <a href="ask.html#firstaid">All first aid steps</a></p>
+<p><strong>Call 911 if</strong> it's their first seizure, it lasts more than 5 minutes, another one follows, it happened in water, they're hurt, or they have trouble breathing or waking up.</p>
+<div class="row"><button class="btn" type="button" id="timerStart">Start the timer</button></div>
+<div id="timing" hidden>
+<p class="clock" id="timer" role="timer">0:00</p>
+<p class="note urgent" id="call" hidden><strong>More than 5 minutes.</strong> <a href="tel:911">Call 911 now</a></p>
+<div class="row"><button class="btn" type="button" id="timerStop">It has stopped</button><a class="btn danger" href="tel:911">Call 911</a><button class="linkbtn" type="button" id="timerCancel">Cancel</button></div>
+</div>
+<p class="sr" id="timerSay" role="alert"></p>
+</div>
+<span data-pic="recovery"></span>
+</section>
+
+<section id="add">
+<div class="peek"><div><h2>Add to the diary</h2><p>Type it, say it, or add a voice note, pictures and video.</p></div><span data-pic="tell"></span></div>
+<div class="panel saidbox">
+<label for="said">Say or type what happened</label>
+<textarea id="said" rows="2" maxlength="1000" placeholder="He had a seizure at 8:30 this morning for two minutes"></textarea>
+<div class="acts"><button class="save" type="button" id="speak" aria-pressed="false">Speak</button><button class="btn" type="button" id="useSaid">Fill in the form</button></div>
+<p id="saidMsg" role="status"></p>
+<p class="small" id="speakNote">Speak in English. Your browser's own speech service (often Google's or Apple's) turns your voice into text, so leave out full names.</p>
+</div>
+<form id="entry" class="panel form wideform" novalidate>
+<fieldset class="q"><legend>What are you writing down?</legend><div class="opts" id="kinds"></div></fieldset>
+<div class="filters"><div class="field"><label for="day">Date</label><input id="day" name="day" type="date" required></div>
+<div class="field"><label for="time">Time <span class="opt">(if you know it)</span></label><input id="time" name="time" type="time"></div></div>
+<div data-for="seizure" class="group">
+<fieldset class="q"><legend>How long did it last? <span class="opt">(a guess is fine)</span></legend><div class="filters short"><div class="field"><label for="mins">Minutes</label><input id="mins" name="mins" type="number" inputmode="numeric" min="0" max="600"></div><div class="field"><label for="secs">Seconds</label><input id="secs" name="secs" type="number" inputmode="numeric" min="0" max="59"></div></div></fieldset>
+<fieldset class="q"><legend>What did it look like?</legend><div class="opts" id="looks"></div></fieldset>
+<label class="tick"><input type="checkbox" name="urgent"><span>We called 911 or went to the hospital</span></label>
+</div>
+<div data-for="med" class="group" hidden>
+<div class="filters"><div class="field"><label for="med">Medicine</label><input id="med" name="med" type="text" maxlength="80" list="medNames" autocomplete="off"><datalist id="medNames"></datalist></div>
+<div class="field"><label for="dose">Dose given <span class="opt">(as on the label)</span></label><input id="dose" name="dose" type="text" maxlength="80" autocomplete="off"></div></div>
+<label class="tick"><input type="checkbox" name="missed"><span>This dose was missed, refused or not kept down</span></label>
+</div>
+<div data-for="mood" class="group" hidden><fieldset class="q"><legend>How did it go?</legend><div class="opts" id="moods"></div></fieldset></div>
+<div class="field wide"><label for="note">Notes <span class="opt">(what happened before, during and after)</span></label><textarea id="note" name="note" rows="3" maxlength="1000"></textarea>
+<div class="acts"><button class="save" type="button" id="noteSpeak" aria-pressed="false" aria-label="Speak your notes">Speak</button><span id="noteMsg" role="status"></span></div></div>
+<fieldset class="q"><legend>Voice, pictures and video <span class="opt">(if you have any)</span></legend>
+<p>Record how your child is acting, or tell it in your own voice. A video can help the doctor. Care for your child first, and film only if it's safe.</p>
+<div class="clipbtns">
+<button type="button" class="save" id="recVoice"><span data-icon="mic"></span><span>Record your voice</span></button>
+<button type="button" class="save" id="recVideo"><span data-icon="film"></span><span>Record a video</span></button>
+<button type="button" class="save" id="takePhoto"><span data-icon="camera"></span><span>Take a picture</span></button>
+<button type="button" class="save" id="pickFiles"><span data-icon="album"></span><span>Choose from this device</span></button>
+</div>
+<input id="clipFile" type="file" accept="image/*,video/*,audio/*" multiple hidden>
+<div id="recorder" class="recorder" role="group" aria-label="Recorder" hidden>
+<video id="camView" muted playsinline aria-label="What the camera sees"></video>
+<p id="recTime" role="timer"></p>
+<div class="acts"><button type="button" class="btn" id="recGo">Start recording</button><button type="button" class="save" id="recFlip">Switch camera</button><button type="button" class="linkbtn" id="recClose">Close</button></div>
+</div>
+<p id="clipMsg" role="status"></p>
+<div id="drafts" class="clips"></div>
+<p class="small">Recordings and pictures stay in this browser, like the rest of your diary. We never receive them.</p>
+</fieldset>
+<p class="error" id="entryError" role="alert"></p>
+<button class="btn" type="submit">Save</button>
+<p id="saved" role="status" tabindex="-1"></p>
+</form>
+</section>
+
+<section id="medicines">
+<div class="peek"><div><h2>Medicine history</h2>
+<p>List every medicine your child has tried, even years ago: the dose, the dates and how they were on it. Copy the dose from the label. Doctors ask about this often.</p></div><span data-pic="pills"></span></div>
+<div id="medList"></div>
+<p id="medMsg" role="status"></p>
+<div class="row"><button class="btn alt" type="button" id="medAdd">Add a medicine</button></div>
+<form id="medForm" class="panel form wideform" novalidate hidden>
+<input type="hidden" name="id">
+<div class="filters"><div class="field"><label for="medName">Medicine</label><input id="medName" name="name" type="text" maxlength="80" autocomplete="off"></div>
+<div class="field"><label for="medDose">Dose <span class="opt">(as on the label)</span></label><input id="medDose" name="dose" type="text" maxlength="80" autocomplete="off"></div></div>
+<div class="filters"><div class="field"><label for="medStart">Started</label><input id="medStart" name="start" type="date"></div>
+<div class="field"><label for="medStop">Stopped <span class="opt">(leave empty if still taking it)</span></label><input id="medStop" name="stop" type="date"></div></div>
+<div class="field"><label for="medEffect">How did it go?</label><select id="medEffect" name="effect"></select></div>
+<div class="field wide"><label for="medNote">What did you notice? <span class="opt">(behavior, sleep, appetite, side effects)</span></label><textarea id="medNote" name="note" rows="3" maxlength="500"></textarea></div>
+<p class="error" id="medError" role="alert"></p>
+<p class="acts"><button class="btn" type="submit">Save medicine</button><button class="linkbtn" type="button" id="medCancel">Cancel</button></p>
+</form>
+<p class="note"><strong>Don't stop or change a medicine because of what you see here.</strong> Stopping a seizure medicine suddenly can cause a serious seizure. Talk to the person who prescribed it.</p>
+</section>
+
+<section id="entries">
+<div class="peek"><div><h2>Your diary</h2></div><span data-pic="diary"></span></div>
+<p id="diaryMsg" role="status"></p>
+<div id="diary"></div>
+<div class="row"><button class="btn alt" type="button" id="more-entries" hidden>Show older entries</button></div>
+</section>
+
+<section id="doctor">
+<div class="peek"><div><h2>Report for the doctor</h2>
+<p>Choose the dates and add your questions. The report updates by itself.</p></div><span data-pic="report"></span></div>
+<div class="panel">
+<div class="filters"><div class="field"><label for="period">Which days?</label><select id="period"><option value="1">Today</option><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 3 months</option><option value="365">Last 12 months</option><option value="own">Choose dates</option></select></div></div>
+<div class="filters" id="own" hidden><div class="field"><label for="from">First day</label><input id="from" type="date"></div><div class="field"><label for="to">Last day</label><input id="to" type="date"></div></div>
+<details><summary>Child's details and your questions</summary><div class="inside form wideform">
+<div class="filters"><div class="field"><label for="child-name">First name or nickname</label><input id="child-name" type="text" maxlength="60" autocomplete="off"></div><div class="field"><label for="child-doctor">Doctor or clinic</label><input id="child-doctor" type="text" maxlength="120" autocomplete="off"></div></div>
+<div class="filters"><div class="field"><label for="child-about">Conditions</label><input id="child-about" type="text" maxlength="300" autocomplete="off"></div><div class="field"><label for="child-allergies">Allergies</label><input id="child-allergies" type="text" maxlength="300" autocomplete="off"></div></div>
+<div class="field wide"><label for="questions">Questions for the doctor</label><textarea id="questions" rows="3" maxlength="1000"></textarea></div>
+</div></details>
+<div class="row"><button class="btn" type="button" id="printIt">Print or save as PDF</button><button class="btn alt" type="button" id="copyIt">Copy as text</button></div>
+<p id="reportMsg" role="status"></p>
+</div>
+<div id="report" class="panel report"></div>
+</section>
+
+<section id="copy">
+<div class="peek"><div><h2>Keep a copy</h2>
+<p>Clearing your browser deletes the diary. Save a copy now and then, or to move it to another phone or computer. Recordings and pictures are in the copy too.</p></div><span data-pic="backup"></span></div>
+<div class="row"><button class="btn alt" type="button" id="backup">Save a copy</button></div>
+<div class="field"><label for="restore">Open a saved copy</label><input id="restore" type="file"></div>
+<p id="copyMsg" role="status"></p>
+<p><button class="linkbtn" type="button" id="wipe">Delete my diary</button></p>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/clips.js"></script>
+<script src="js/health.js"></script>
+</body>
+</html>

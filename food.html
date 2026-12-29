@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food, yoga, exercise and reminders for autistic people | NeuroShine</title>
+<meta name="description" content="A simple meal plan by age, good foods, foods to avoid, yoga and exercise, daily reminders, and home comforts.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. Please turn on JavaScript for the sample day and reminders.</p></noscript>
+<main id="main" class="wrap banded lively in-food">
+<section class="band clay">
+<h1>Eat well, move more, feel better</h1>
+<p class="lead">No food, yoga pose or exercise cures autism. But regular meals, enough water, daily movement and medicine on time can help someone feel and sleep better.</p>
+<div class="row"><a class="btn" href="#reminders">Set reminders</a><a class="btn alt" href="#best">See good foods</a><a class="btn alt" href="#move">Yoga and exercise</a><a class="btn alt" href="#home">Home comforts</a></div>
+</section>
+
+<section id="plan">
+<h2>Plan the day</h2>
+<p>Many autistic people don't notice hunger or thirst until they feel unwell. Eating at the same times each day helps, and so does knowing what's coming.</p>
+<div class="field"><label for="ageplan">Show a sample day for</label><select id="ageplan"></select></div>
+<p class="drinks" id="drinks" aria-live="polite"></p>
+<div class="dayplan">
+<ol class="day" id="sample"></ol>
+<span data-pic="dayscene"></span>
+</div>
+<div class="row"><button class="btn" type="button" id="usePlan">Use these times as my reminders</button></div>
+<p class="small">This is an example, so swap in foods the person already eats. Babies under 1 need breast milk or formula. From about 6 months they can also have 4 to 8 ounces of water a day.</p>
+
+<h3>If the list of accepted foods is short</h3>
+<ul class="cards">
+<li><span data-pic="dinner"></span><p><strong>Put one safe food on every plate,</strong> so there's always something to eat.</p></li>
+<li><span data-pic="taste"></span><p><strong>Offer a tiny taste of something new</strong> beside it, with no pressure. It can take a dozen tries or more.</p></li>
+<li><span data-pic="shapes"></span><p><strong>Change one thing at a time:</strong> first the shape, then the brand, then the flavor.</p></li>
+<li><span data-pic="carrots"></span><p><strong>Go by texture.</strong> Someone who hates soft carrots may like them raw and crunchy (from age 4) or blended into sauce.</p></li>
+</ul>
+</section>
+
+<section id="best">
+<h2>Good foods to build meals from</h2>
+<p>These are healthy for everyone. They matter more when someone eats only a few foods, because fiber, calcium, vitamin D and iron can run low.</p>
+<ul class="tips">
+<li><span data-pic="fruit"></span><div><h3>Fruit and vegetables</h3><p>Pears, berries, peas, sweet potato. Frozen, blended or canned in juice all count.</p></div></li>
+<li><span data-pic="grain"></span><div><h3>Whole grains</h3><p>Oatmeal, brown rice, whole wheat bread or pasta. The fiber helps prevent constipation.</p></div></li>
+<li><span data-pic="protein"></span><div><h3>Protein</h3><p>Eggs, chicken, beans, lentils, tofu. These keep energy steady for longer.</p></div></li>
+<li><span data-pic="fish"></span><div><h3>Fish twice a week</h3><p>Salmon, sardines or trout for omega-3 fats. Fish sticks are a fair start.</p></div></li>
+<li><span data-pic="milk"></span><div><h3>Milk, yogurt, cheese</h3><p>For calcium and vitamin D. Fortified soy milk works too.</p></div></li>
+<li><span data-pic="iron"></span><div><h3>Iron foods</h3><p>Lean meat, beans, fortified cereal. Add orange or tomato to absorb more iron.</p></div></li>
+</ul>
+</section>
+
+<section id="avoid">
+<h2>Foods to limit or avoid</h2>
+<div class="cols">
+<div><span data-pic="soda"></span><h3>Limit these</h3><ul>
+<li>Soda, sweet tea and sports drinks</li>
+<li>Caffeine, especially after midday. It can worsen sleep and anxiety.</li>
+<li>Energy drinks: none for children and teens</li>
+<li>Chips, candy and fast food as everyday meals</li>
+<li>Juice: up to 4 ounces a day at ages 1 to 3, and 8 ounces from age 7</li>
+</ul></div>
+<div><span data-pic="honey"></span><h3>Avoid for safety</h3><ul>
+<li>Honey before age 1, because of botulism</li>
+<li>Whole grapes, whole nuts, popcorn, hot dog rounds and hard raw vegetables before age 4, because of choking</li>
+<li>Any food the person is allergic to. For trouble breathing or a swollen face or tongue, call 911.</li>
+<li>“Detox” products, chlorine dioxide (MMS) and very high-dose vitamins. They don't treat autism and can cause serious harm.</li>
+</ul></div>
+<div><span data-pic="breadmilk"></span><h3>Don't cut out without a doctor</h3><ul>
+<li>Gluten (wheat, barley, rye)</li>
+<li>Milk and other dairy</li>
+</ul><p>Studies haven't shown that gluten-free or dairy-free diets reliably help autism. They do help people with celiac disease, an allergy or an intolerance, so ask for a test before you stop these foods.</p></div>
+</div>
+<p class="note urgent gap"><strong>See a doctor about eating</strong> if there's weight loss, choking or gagging, fewer foods over time, constant tiredness, or eating things that aren't food. Ask for a dietitian or a feeding therapist.</p>
+</section>
+
+<section id="move">
+<h2>Yoga and exercise</h2>
+<p>In studies of autistic children and teens, regular exercise improved social skills. It can also help with movement skills and repetitive behaviors. Yoga looks promising for calm and balance, but the studies are small. Neither one replaces therapy or medicine.</p>
+
+<h3 id="yogahead">A 10-minute calm yoga routine</h3>
+<p>Do it at the same time each day, in the same order. Show each pose instead of explaining it, and stop while it's still fun.</p>
+<ol class="day" aria-labelledby="yogahead">
+<li class="move"><span class="when">1 minute</span><span data-pic="balloon"></span><span class="what"><strong>Balloon breathing</strong><span>Sit comfortably. Breathe in through the nose and let the belly grow, then breathe out slowly.</span></span></li>
+<li class="move"><span class="when">2 minutes</span><span data-pic="cat"></span><span class="what"><strong>Cat and cow</strong><span>On hands and knees, round the back up like a cat, then let the belly sink and look ahead.</span></span></li>
+<li class="move"><span class="when">1 minute</span><span data-pic="dog"></span><span class="what"><strong>Downward dog</strong><span>Hands and feet on the floor, hips up high. Bend the knees if the legs feel tight.</span></span></li>
+<li class="move"><span class="when">2 minutes</span><span data-pic="tree"></span><span class="what"><strong>Tree</strong><span>Stand on one leg with the other foot on the ankle. Hold a wall or a hand, then swap legs.</span></span></li>
+<li class="move"><span class="when">1 minute</span><span data-pic="butterfly"></span><span class="what"><strong>Butterfly</strong><span>Sit with the soles of the feet together and gently move the knees up and down.</span></span></li>
+<li class="move"><span class="when">1 minute</span><span data-pic="child"></span><span class="what"><strong>Child's pose</strong><span>Kneel, fold forward and rest the forehead on the floor or a pillow.</span></span></li>
+<li class="move"><span class="when">2 minutes</span><span data-pic="rest"></span><span class="what"><strong>Quiet rest</strong><span>Lie on the back with the lights low. A favorite toy on the belly can rise and fall with each breath.</span></span></li>
+</ol>
+<div class="row"><button class="btn" type="button" id="addMove">Set an exercise reminder</button></div>
+
+<div class="cols gap">
+<div><span data-pic="play"></span><h3>How much movement</h3><ul>
+<li><strong>Ages 1 to 5:</strong> active play all through the day, about 3 hours in total.</li>
+<li><strong>Ages 6 to 17:</strong> 60 minutes a day. Include running, climbing or jumping on 3 days a week.</li>
+<li><strong>Adults:</strong> 30 minutes, 5 days a week, plus strength exercises on 2 days.</li>
+<li><strong>From age 65:</strong> the same, plus balance practice such as standing on one foot.</li>
+</ul><p>Short bursts count. If this is too much, start with 5 minutes.</p></div>
+<div><span data-pic="swim"></span><h3>Exercises to try</h3><ul>
+<li><strong>Walking, running or cycling:</strong> steady and predictable, with no team rules.</li>
+<li><strong>Swimming:</strong> a full-body workout, with lessons from someone who knows autism.</li>
+<li><strong>Martial arts or ball games:</strong> practice in taking turns and copying moves.</li>
+<li><strong>Dancing or an obstacle course:</strong> good indoors, using cushions, tape lines and music.</li>
+<li><strong>Pushing and carrying:</strong> wall push-ups, or helping with the shopping. Some people find this calming.</li>
+</ul></div>
+<div><span data-pic="train"></span><h3>Making it easier</h3><ul>
+<li>Start with something they already love, such as spinning, jumping or trains.</li>
+<li>Use a picture list and a timer, so the end is clear.</li>
+<li>Choose a quiet place or time, with soft clothes and no loud music.</li>
+<li>Move with them. Many people copy better than they follow instructions.</li>
+<li>Keep the last hour before bed for gentle yoga only.</li>
+</ul></div>
+</div>
+<p class="note urgent gap"><strong>Stay safe.</strong> Autistic children have a much higher risk of drowning, so keep a child within arm's reach near any water, even after lessons. Ask a doctor first if the person has epilepsy, a heart or joint problem, or Down syndrome, which can affect the neck. Never force a pose, and skip headstands. Stop for pain, dizziness or trouble breathing. Call 911 for chest pain or fainting.</p>
+</section>
+
+<section id="reminders">
+<div class="peek"><div><h2>Water, meal, medicine and exercise reminders</h2>
+<p>Add each reminder once and it comes back every day. Tick it when it's done, so it's clear a medicine has already been taken.</p></div><span data-pic="timer"></span></div>
+<div class="remind">
+<form class="form panel" id="addForm" novalidate>
+<h3>Add a reminder</h3>
+<div class="opts" id="kinds" role="group" aria-label="What is it for?"></div>
+<div class="field"><label for="rtime">Time</label><input type="time" id="rtime" required></div>
+<div class="field"><label for="rlabel">Note <span class="opt">(optional)</span></label><input type="text" id="rlabel" maxlength="60" autocomplete="off" aria-describedby="rhint"><p class="small" id="rhint">For example “Blue cup” or “Morning medicine, with food”.</p></div>
+<p class="error" id="rerror" role="alert"></p>
+<button class="btn" type="submit">Add reminder</button>
+</form>
+<div>
+<h3 id="todayhead">Today</h3>
+<p id="status" aria-live="polite"></p>
+<ul class="day list" id="today" aria-labelledby="todayhead"></ul>
+<p id="undo" role="status"></p>
+<div id="listacts">
+<div class="row"><button class="btn" type="button" id="ics">Add to my calendar</button><button class="btn alt" type="button" id="popups">Turn on pop-ups</button></div>
+<p class="small" id="popmsg" role="status"></p>
+<p class="small"><strong>Use your calendar for anything important, like medicine.</strong> Its alerts can reach you when this website is closed. Open the downloaded file on your phone or computer, and check that the first alert arrives. Pop-ups work only while this page is open.</p>
+<p><button class="linkbtn" type="button" id="clear">Delete all reminders</button></p>
+</div>
+</div>
+</div>
+<p class="small">Reminders are kept only in this browser. We never receive them. On a shared computer, use a nickname instead of a medicine's name.</p>
+
+<div class="cols gap">
+<div><span data-pic="pills"></span><h3>Taking medicine safely</h3><ul>
+<li><strong>Missed a dose?</strong> Check the leaflet or ask the pharmacist. Don't take two doses to catch up.</li>
+<li><strong>Don't stop suddenly</strong> without asking the prescriber.</li>
+<li><strong>Liquid risperidone:</strong> never mix it with cola or tea. Water, orange juice, coffee or low-fat milk are fine.</li>
+<li><strong>Grapefruit</strong> can make some medicines stronger, possibly including aripiprazole. Ask the pharmacist.</li>
+<li><strong>St. John's wort</strong> can be dangerous with antidepressants.</li>
+<li><strong>Ask before crushing</strong> a pill or mixing it into food.</li>
+</ul><p>Too much or the wrong medicine? Call Poison Control at <a class="phone" href="tel:+18002221222">800-222-1222</a>. Call 911 if someone collapses, has a seizure or can't be woken.</p></div>
+<div><span data-pic="water"></span><h3>Making water easier</h3><ul>
+<li>Keep a favorite cup or bottle in sight.</li>
+<li>Try ice, a straw, cold or warm water, or a slice of fruit.</li>
+<li>Soup, melon, oranges and yogurt add fluid too.</li>
+<li>Offer more in hot weather, during exercise and when ill.</li>
+<li>Follow the doctor's limit if there's a heart or kidney problem.</li>
+</ul><p><strong>Get medical care now</strong> for very dark urine or almost none, sunken eyes, confusion or fainting.</p>
+<p>Being thirsty all the time and urinating a lot also needs a doctor's visit. Some autism medicines can raise blood sugar.</p></div>
+</div>
+</section>
+
+<section id="home">
+<div class="peek"><div><h2>Home comforts that can help</h2>
+<p>Home remedies can't treat autism itself. They can ease the everyday problems that often come with it. Check with a doctor or pharmacist before trying any herb or supplement.</p></div><span data-pic="calm"></span></div>
+<details open><summary><span data-icon="fruit"></span>Constipation</summary><div class="inside"><ul>
+<li>Offer more water, and fruit such as pears, prunes or kiwi.</li>
+<li>From age 1, try a small glass of prune, pear or apple juice.</li>
+<li>Sit on the toilet for 5 to 10 minutes after breakfast or dinner, with feet on a stool.</li>
+<li>Walk, jump or play every day.</li>
+</ul><p class="note"><strong>Call the doctor if</strong> there's blood, vomiting, a swollen or very painful belly, or no improvement after a week. Don't give a child laxatives or enemas unless the doctor says so.</p></div></details>
+<details><summary><span data-icon="sleep"></span>Trouble sleeping</summary><div class="inside"><ul>
+<li>Follow the same short routine every night: bath, pajamas, story, lights out.</li>
+<li>Turn off screens an hour before bed, and keep the room dark, cool and quiet.</li>
+<li>Try steady background sound, such as a fan.</li>
+<li>Get up at the same time every day.</li>
+</ul><p class="note"><strong>Ask the doctor first about melatonin,</strong> and about snoring with pauses in breathing or poor sleep that lasts more than a few weeks.</p></div></details>
+<details><summary><span data-icon="quiet"></span>Too much noise, light or stress</summary><div class="inside"><ul>
+<li>Go somewhere dim and quiet, and use few words.</li>
+<li>Offer headphones, a favorite object, or a swing or rocking chair.</li>
+<li>Try a warm bath, slow breathing, or a firm hug if they want one.</li>
+<li>A weighted blanket helps some people relax while awake. They must be able to push it off alone.</li>
+</ul><p class="note"><strong>Never use a weighted blanket under age 2.</strong> Ask a doctor first for any young child, or anyone with epilepsy or a breathing or heart problem.</p></div></details>
+<details><summary><span data-icon="toast"></span>Upset stomach</summary><div class="inside"><ul>
+<li>Give small sips often. An oral rehydration drink from the pharmacy is best after vomiting or diarrhea.</li>
+<li>Offer plain foods they already like, such as toast, rice or banana.</li>
+<li>Rest with a warm, not hot, cloth on the belly.</li>
+</ul><p class="note"><strong>Call the doctor if</strong> they can't keep fluids down, there's blood, the pain is strong, or it lasts more than a day. For a baby, call right away.</p></div></details>
+<details><summary><span data-icon="tea"></span>Cough or cold</summary><div class="inside"><ul>
+<li>From age 1, half a teaspoon to a teaspoon of honey can calm a cough. Never give honey to a baby under 1.</li>
+<li>Use saline nose drops and a cool-mist humidifier.</li>
+<li>Offer warm soup and extra drinks.</li>
+</ul><p class="note"><strong>Don't give cough and cold medicine under age 4,</strong> and ask the doctor first at ages 4 to 6. Call 911 for trouble breathing.</p></div></details>
+<p class="note gap"><strong>Sudden change in behavior?</strong> It may be pain the person can't explain. Check teeth, ears and belly, and call the doctor.</p>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/food.js"></script>
+</body>
+</html>

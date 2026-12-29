@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achievements: daily rewards, milestones, motivation, careers and community | NeuroShine</title>
+<meta name="description" content="Daily rewards and a sticker book, encouragement for parents and children, milestones, career ideas, and other families to meet.">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23f0b240' stroke-width='7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"></header>
+<noscript><p class="wrap"><a href="index.html">Home</a> · <a href="treatments.html">Treatments</a> · <a href="about.html">About</a>. Please turn on JavaScript for milestones and the family list.</p></noscript>
+<main id="main" class="wrap banded lively in-achievements">
+<div class="band green">
+<h1>Achievements</h1>
+<p class="lead">Small rewards for every day, your child's milestones, kind words, career ideas and other families to share it with.</p>
+<div class="row"><a class="btn" href="#rewards">Today's rewards</a><a class="btn alt" href="#motivation">Motivation</a><a class="btn alt" href="#milestones">Milestones</a><a class="btn alt" href="#careers">Careers</a><a class="btn alt" href="#community">Families</a></div>
+</div>
+
+<section id="rewards">
+<div class="peek"><div><h2>Today's rewards</h2>
+<p>Small things you do together earn sparks. Every 5 sparks, your child chooses a sticker. Missing a day never takes anything away.</p></div><span data-pic="starkid"></span></div>
+<div class="panel quest" id="quest"></div>
+<div class="panel stepsbox">
+<svg class="rays" id="rays" viewBox="0 0 200 200" aria-hidden="true"></svg>
+<div><h3>Five small steps</h3><ul class="ticks" id="steps"></ul><p id="stepsSay" role="status"></p></div>
+<span data-pic="teatime"></span>
+</div>
+<div class="panel bookbox">
+<h3>Sticker book</h3>
+<p id="bookSay" role="status" tabindex="-1"></p>
+<ul class="book" id="book"></ul>
+<details><summary>How to earn sparks</summary><div class="inside"><ul>
+<li>Today's little adventure: 1 spark.</li>
+<li>Each small step: 1 spark.</li>
+<li>A new milestone: 3 sparks.</li>
+<li>A full star chart: 5 sparks.</li>
+<li>When a sticker is in the book, choosing it again turns it gold.</li>
+</ul></div></details>
+</div>
+</section>
+
+<section id="stars">
+<div class="peek"><div><h2>Star chart for your child</h2>
+<p>Choose one thing your child is practicing, and something they'd love after five stars. Give a star for trying, not only for getting it right.</p>
+<p>Pick a skill that makes your child's own life easier, such as asking for a break. Don't use stars to stop flapping, rocking or other things that help them stay calm.</p></div><span data-pic="starkid"></span></div>
+<div id="charts" class="stack"></div>
+<form id="starForm" class="panel form wideform" novalidate>
+<div class="filters"><div class="field"><label for="goal">What are they practicing?</label><input id="goal" name="goal" type="text" maxlength="60" placeholder="Asking for a break" autocomplete="off"></div>
+<div class="field"><label for="prize">What happens after 5 stars?</label><input id="prize" name="prize" type="text" maxlength="60" placeholder="A trip to see the trains" autocomplete="off"></div></div>
+<p class="error" role="alert" id="starError"></p>
+<button class="btn" type="submit">Make a star chart</button>
+</form>
+<p class="small">Your steps, stickers and star charts stay in this browser. We never receive them.</p>
+</section>
+
+<section id="motivation">
+<div class="peek"><div><h2>Motivation helper</h2>
+<p>Encouragement for you and for your child, on good days and hard ones.</p></div><span data-pic="praise"></span></div>
+<fieldset class="q" id="boostFor"><legend>Who is it for?</legend><div class="opts"><label><input type="radio" name="for" value="parent" checked><span>For me, the parent</span></label><label><input type="radio" name="for" value="child"><span>For my child</span></label></div></fieldset>
+<div class="cheer"><p class="small" id="kindFor">For you</p><p id="kind">You don't have to do everything today. One small thing is enough.</p></div>
+<div class="chatwith">
+<section class="panel askbox" id="talk" aria-labelledby="chatTitle">
+<div class="chathead"><h2 id="chatTitle">Tell the helper more</h2><button class="linkbtn" type="button" id="chatClear" hidden>New chat</button></div>
+<div class="chatlog" id="chatLog" tabindex="0" role="region" aria-label="Conversation"></div>
+<p class="sr" id="chatSay" role="status"></p>
+<form id="chatForm" data-mode="parent"><label class="sr" for="chatText">How are you doing?</label><textarea id="chatText" rows="2" maxlength="1000" placeholder="How are you doing?" aria-describedby="chatNote"></textarea><button class="btn" type="submit" id="chatSend">Send</button></form>
+<p class="small" id="chatNote">This is a computer program, not a counselor. Messages may be sent to Anthropic, the company behind our AI, so leave out names. This chat is never saved to your account. In danger? Call 911, or call or text 988.</p>
+</section>
+<span data-pic="hug"></span>
+</div>
+</section>
+
+<section id="milestones">
+<div class="peek"><div><h2>Your child's milestones</h2>
+<p>A new word, a new food, a first sleepover. Each one lights a star. Every child has their own pace, so nothing here is late or too small.</p></div><span data-pic="medal"></span></div>
+<div class="panel skybox">
+<form id="mileForm" class="form wideform" novalidate>
+<h3 id="mileTitle">Add a milestone</h3>
+<div class="field wide"><label for="what">What did they do?</label><input id="what" name="what" type="text" maxlength="120" placeholder="Asked for a break by pointing" autocomplete="off"></div>
+<fieldset class="q"><legend>What kind is it?</legend><div class="opts" id="mileKinds"></div></fieldset>
+<div class="filters"><div class="field"><label for="mileDay">Date <span class="opt">(a guess is fine)</span></label><input id="mileDay" name="day" type="date"></div>
+<div class="field"><label for="child">Child's nickname <span class="opt">(optional)</span></label><input id="child" name="child" type="text" maxlength="30" list="children" autocomplete="off"><datalist id="children"></datalist></div></div>
+<div class="field wide"><label for="mileNote">How it happened <span class="opt">(optional)</span></label><textarea id="mileNote" name="note" rows="2" maxlength="500"></textarea></div>
+<p class="error" role="alert" id="mileError"></p>
+<p class="acts"><button class="btn" type="submit" id="mileSave">Save milestone</button><button class="linkbtn" type="button" id="mileCancel" hidden>Cancel</button></p>
+</form>
+<div class="skyside"><div id="sky"></div><p id="skySay"></p></div>
+</div>
+<p class="note" id="mileMsg" role="status" tabindex="-1" hidden></p>
+<div class="field" id="whoBox" hidden></div>
+<div id="mileList"></div>
+<p class="acts"><button class="btn alt" type="button" id="mileMore" hidden>Show all</button><button class="save" type="button" id="mileCopy" hidden>Copy the list</button></p>
+<p class="small">Milestones stay in this browser. We never receive them. Clearing your browser deletes them, so copy the list now and then.</p>
+<p>Want to check how your child is developing? See the <a href="ages.html">signs at each age</a>, or the CDC's free <a href="https://www.cdc.gov/act-early/milestones/index.html" target="_blank" rel="noopener">milestone checklists<span class="small"> (new tab)</span></a> for ages 2 months to 5 years.</p>
+</section>
+
+<section id="careers">
+<div class="peek"><div><h2>Careers and your child's future</h2>
+<p>Start from what your child enjoys and does well. Autistic people work in every field, some full time, some a few hours a week with a job coach.</p></div><span data-pic="future"></span></div>
+<h3>What do they love?</h3>
+<p>These are ideas to try, not limits. Any interest can lead somewhere.</p>
+<ul class="cards">
+<li><span data-pic="puppy"></span><p><strong>Animals.</strong> Try now: walk a dog or visit a shelter. Jobs: pet groomer, vet assistant, farm worker.</p></li>
+<li><span data-pic="computer"></span><p><strong>Computers and games.</strong> Try now: free coding on Scratch. Jobs: software tester, programmer, game artist.</p></li>
+<li><span data-pic="shapes"></span><p><strong>Patterns and order.</strong> Try now: sort coins, books or cards. Jobs: library, lab, stock or accounts work.</p></li>
+<li><span data-pic="album"></span><p><strong>Drawing, music and film.</strong> Try now: make a short cartoon or song. Jobs: designer, animator, sound technician.</p></li>
+<li><span data-pic="food"></span><p><strong>Cooking.</strong> Try now: follow a picture recipe. Jobs: baker, kitchen worker, food tester.</p></li>
+<li><span data-pic="train"></span><p><strong>Trains and cars.</strong> Try now: read maps and timetables. Jobs: mechanic, transit worker, dispatcher.</p></li>
+<li><span data-pic="plant"></span><p><strong>Plants and outdoors.</strong> Try now: grow beans on a windowsill. Jobs: gardener, park or greenhouse worker.</p></li>
+<li><span data-pic="clinic"></span><p><strong>Helping people.</strong> Try now: set the table or carry shopping. Jobs: care assistant, teacher's aide, hospital worker.</p></li>
+</ul>
+<h3>Steps toward work</h3>
+<details open><summary>While still in school</summary><div class="inside"><ul>
+<li>From about age 14, ask for “pre-employment transition services”: job tours, work practice and help choosing a path. Some states start earlier or later.</li>
+<li>By 16, the school plan (IEP) must include goals for life after school. Some states start at 14.</li>
+<li>Practice at home counts: cooking, using money, riding the bus, keeping a calendar.</li>
+<li>Try volunteering or a few hours of paid work before leaving school.</li>
+</ul></div></details>
+<details><summary>Getting a job</summary><div class="inside"><ul>
+<li><strong>Vocational rehabilitation (VR)</strong> is each state's free agency for training, job search and job coaching. <a href="https://rsa.ed.gov/about/states" target="_blank" rel="noopener">Find yours<span class="small"> (new tab)</span></a>.</li>
+<li><strong>Project SEARCH</strong> gives young people about a year of internships inside a real workplace. <a href="https://www.projectsearch.us/" target="_blank" rel="noopener">Find a site<span class="small"> (new tab)</span></a>.</li>
+<li><strong>Supported employment</strong> means a coach helps at the workplace, for as long as needed. Ask VR or your waiver.</li>
+<li><strong>Federal jobs</strong> have a simpler way in for people with disabilities, called Schedule A. <a href="https://www.opm.gov/policy-data-oversight/disability-employment/hiring/" target="_blank" rel="noopener">Read how it works<span class="small"> (new tab)</span></a>.</li>
+</ul></div></details>
+<details><summary>College and training</summary><div class="inside"><ul>
+<li><a href="https://thinkcollege.net/" target="_blank" rel="noopener">Think College<span class="small"> (new tab)</span></a> lists college programs for students with an intellectual disability.</li>
+<li>At any college, register with the disability office. The school plan (IEP) doesn't carry over.</li>
+<li>Trade schools, apprenticeships and certificates are good paths too.</li>
+</ul></div></details>
+<details><summary>Working without losing benefits</summary><div class="inside"><ul>
+<li>Earning money doesn't always end SSI or Medicaid. Ask before starting, not after.</li>
+<li>Social Security's Ticket to Work program gives free advice from age 18 to 64. Call <a href="tel:+18669687842">866-968-7842</a> or see <a href="https://choosework.ssa.gov/" target="_blank" rel="noopener">Choose Work<span class="small"> (new tab)</span></a>.</li>
+<li>Report earnings to Social Security every month, to avoid having to pay money back.</li>
+</ul></div></details>
+<details><summary>Support at work</summary><div class="inside"><ul>
+<li>Employees can ask for changes that help, such as written instructions, a quieter desk or set hours.</li>
+<li>The Job Accommodation Network gives free advice to workers and employers: <a href="tel:+18005267234">800-526-7234</a>.</li>
+</ul></div></details>
+<p>Who decides things after 18, wills and trusts are on <a href="future.html">Guardianship and planning</a>. Money for training and care is under <a href="treatments.html#benefits">US benefits</a>.</p>
+</section>
+
+<section id="community">
+<h2>Community</h2>
+<ul class="cards three">
+<li><span data-pic="buddies"></span><p><a href="#buddy">Find a buddy</a> Another parent to talk with, at the same stage as you.</p></li>
+<li><span data-pic="mentor"></span><p><a href="#mentors">Mentorship</a> Learn from a parent who has been there, or guide someone new.</p></li>
+<li><span data-pic="picnic"></span><p><a href="#meets">Social gatherings</a> Meet other families in a public place near you.</p></li>
+</ul>
+<p id="buddyGuest" hidden><a class="btn" href="login.html#next=achievements">Sign in to join</a></p>
+<p class="note" id="buddyMsg" role="status" tabindex="-1" hidden></p>
+<div id="buddyArea" hidden></div>
+<details><summary>Staying safe</summary><div class="inside"><ul>
+<li>We don't check who people are. Treat everyone as someone you've just met.</li>
+<li>Meet in a public place the first few times, and tell someone where you'll be.</li>
+<li>Don't share your child's full name, school, photo or address, and don't leave your child alone with a buddy.</li>
+<li>Another parent isn't a doctor. Don't change a medicine or treatment because of their advice.</li>
+<li>Never send money. Use Report if something feels wrong. In danger, call 911.</li>
+</ul></div></details>
+</section>
+
+<section id="buddy">
+<div class="peek"><div><h2>Find a buddy</h2>
+<p>These parents would like someone to talk with. Say hello, and you share email addresses only if you both say yes.</p></div><span data-pic="buddies"></span></div>
+<div id="buddyList"></div>
+</section>
+
+<section id="mentors">
+<div class="peek"><div><h2>Mentorship</h2>
+<p>Find a mentor, or be one. A mentor is a parent a few years further on, who can share what helped their family. Mentors here are volunteers, and we don't train or check them.</p></div><span data-pic="mentor"></span></div>
+<div id="mentorList"></div>
+<p>Want a trained mentor? <a href="https://www.p2pusa.org/parents/" target="_blank" rel="noopener">Parent to Parent USA<span class="small"> (new tab)</span></a> matches you with a trained volunteer parent for free, in most states.</p>
+</section>
+
+<section id="meets">
+<div class="peek"><div><h2>Social gatherings</h2>
+<p>Meetups in public places, posted by other parents. We read each one before it appears, but we don't run them.</p></div><span data-pic="picnic"></span></div>
+<div class="field"><label for="meetState">Where?</label><select id="meetState"></select></div>
+<div id="meetList" class="stack"></div>
+<p class="note" id="meetMsg" role="status" tabindex="-1" hidden></p>
+<div id="meetMine"></div>
+<details id="meetBox"><summary>Post a gathering</summary><div class="inside">
+<p id="meetGuest" hidden><a href="login.html#next=achievements">Sign in</a> to post one.</p>
+<form id="meetForm" class="form wideform" novalidate hidden>
+<div class="field wide"><label for="title">What is it?</label><input id="title" name="title" type="text" maxlength="80" placeholder="Quiet hour at the playground" autocomplete="off"></div>
+<div class="filters"><div class="field"><label for="mday">Date</label><input id="mday" name="day" type="date"></div><div class="field"><label for="mtime">Start time</label><input id="mtime" name="time" type="time"></div></div>
+<div class="field wide"><label for="place">Public place and street</label><input id="place" name="place" type="text" maxlength="120" autocomplete="off"></div>
+<div class="filters"><div class="field"><label for="mcity">City</label><input id="mcity" name="city" type="text" maxlength="60" autocomplete="off"></div><div class="field"><label for="mstate">State</label><select id="mstate" name="state"></select></div></div>
+<div class="field wide"><label for="mabout">Details <span class="opt">(ages, noise, quiet space, what to bring)</span></label><textarea id="mabout" name="about" rows="3" maxlength="500"></textarea></div>
+<div class="field wide"><label for="link">Web page for it <span class="opt">(optional, starts with https://)</span></label><input id="link" name="link" type="url" maxlength="200" autocomplete="off"></div>
+<label class="tick"><input type="checkbox" name="adult"><span>I'm 18 or older, and this is in a public place, not a home.</span></label>
+<p class="error" role="alert"></p>
+<button class="btn" type="submit">Send it to be checked</button>
+</form></div></details>
+</section>
+</main>
+<footer id="foot"></footer>
+<script src="js/data-states.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/parents.js"></script>
+<script src="js/rewards.js"></script>
+<script src="js/achievements.js"></script>
+<script src="js/community.js"></script>
+</body>
+</html>

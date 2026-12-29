@@ -1,0 +1,20 @@
+# Recreated by "npm install"
+node_modules/
+
+# Accounts, bookings and other private data must never be uploaded
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+
+# Keys and passwords
+.env
+.env.*
+*.pem
+*.key
+
+# This computer only
+*.log
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
